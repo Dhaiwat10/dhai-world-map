@@ -1,0 +1,21 @@
+export const visitedCountries = [
+  { name: "India", code: "IN", atlasName: "India", lat: 28.6139, lng: 77.2090 },
+  { name: "United States", code: "US", atlasName: "United States of America", lat: 38.9072, lng: -77.0369 },
+  { name: "Canada", code: "CA", atlasName: "Canada", lat: 45.4215, lng: -75.6972 },
+  { name: "Turkey", code: "TR", atlasName: "Turkey", lat: 39.9334, lng: 32.8597 },
+  { name: "Georgia", code: "GE", atlasName: "Georgia", lat: 41.7151, lng: 44.8271 },
+  { name: "Indonesia", code: "ID", atlasName: "Indonesia", lat: -6.2088, lng: 106.8456 },
+  { name: "Malaysia", code: "MY", atlasName: "Malaysia", lat: 3.1390, lng: 101.6869 },
+  { name: "Singapore", code: "SG", atlasName: "Singapore", lat: 1.3521, lng: 103.8198 },
+  { name: "Thailand", code: "TH", atlasName: "Thailand", lat: 13.7563, lng: 100.5018 },
+  { name: "Nepal", code: "NP", atlasName: "Nepal", lat: 27.7172, lng: 85.3240 },
+  { name: "Japan", code: "JP", atlasName: "Japan", lat: 35.6762, lng: 139.6503 },
+  { name: "Vietnam", code: "VN", atlasName: "Vietnam", lat: 21.0278, lng: 105.8342 },
+  { name: "Spain", code: "ES", atlasName: "Spain", lat: 40.4168, lng: -3.7038 },
+  { name: "Portugal", code: "PT", atlasName: "Portugal", lat: 38.7223, lng: -9.1393 },
+  { name: "Netherlands", code: "NL", atlasName: "Netherlands", lat: 52.3676, lng: 4.9041 },
+  { name: "France", code: "FR", atlasName: "France", lat: 48.8566, lng: 2.3522 },
+  { name: "Italy", code: "IT", atlasName: "Italy", lat: 41.9028, lng: 12.4964 },
+  { name: "United Arab Emirates", code: "AE", atlasName: "United Arab Emirates", lat: 24.4539, lng: 54.3773 },
+  { name: "Maldives", code: "MV", atlasName: "Maldives", lat: 4.1755, lng: 73.5093 }
+];
